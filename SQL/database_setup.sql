@@ -1,0 +1,4 @@
+CREATE DATABASE ecommerce_analytics;
+GO
+
+

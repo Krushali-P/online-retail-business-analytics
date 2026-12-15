@@ -1,0 +1,34 @@
+
+# Raw and cleaned datasets
+data/
+
+# Excel workbooks containing transaction data
+excel/*.xlsx
+
+# Power BI files containing embedded transaction data
+powerbi/*.pbix
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Temporary Excel files
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Virtual environments
+venv/
+.venv/
+
+# Exclude Power BI files and embedded data
+/Power BI/
+
+# Exclude Excel workbooks
+/Excel/
+
+# Exclude datasets
+/data/
