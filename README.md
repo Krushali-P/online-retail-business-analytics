@@ -204,5 +204,18 @@ Source: https://archive.ics.uci.edu/dataset/352/online+retail
 
 Data Analytics Portfolio Project
 
+## Live Dashboard
 
+Explore the interactive Tableau dashboard:
+
+[View Online Retail Business Analytics Dashboard](https://public.tableau.com/app/profile/krushali.p7374/viz/OnlineRetailBusinessAnalytics/OnlineRetailBusinessAnalytics)
+
+**Dashboard includes:**
+- Monthly Revenue Trend
+- Top 10 Products, Customers and Countries
+- Customer Segmentation
+- Monthly Cancellation Trend
+- Monthly Cancellation Value
+- Interactive Country and Date filters
+- Business KPI cards
 
