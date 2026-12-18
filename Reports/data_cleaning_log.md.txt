@@ -1,0 +1,51 @@
+
+# Data Cleaning Log
+
+## Project
+E-commerce Business Analytics
+
+## Dataset
+UCI Online Retail Dataset
+
+## 1. Data Cleaning Operations
+
+- Created a working copy of the original dataset.
+- Standardized column names.
+- Converted InvoiceDate to datetime format.
+- Converted CustomerID to nullable integer.
+- Investigated and removed exact duplicate records.
+- Replaced missing product descriptions with "Unknown Product".
+- Retained missing CustomerID records.
+- Classified transactions into Sale, Return and Cancellation.
+- Created SalesAmount using Quantity × UnitPrice.
+- Saved the cleaned dataset in CSV format.
+
+## 2. Data Quality Decisions
+
+| Issue | Action |
+|---|---|
+| Missing CustomerID | Retained |
+| Missing Description | Replaced with Unknown Product |
+| Duplicate Records | Removed exact duplicates from working copy |
+| Negative Quantity | Retained and classified |
+| Zero/Negative Price | Retained for further investigation |
+
+## 3. Important Notes
+
+- Original dataset remains unchanged.
+- No artificial customer IDs were created.
+- Returns and cancellations are retained for analysis.
+- Duplicate removal requires source-level validation.
+
+## 4. Output File
+
+online_retail_cleaned.csv
+
+Location: data/cleaned/
+
+## 5. Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
